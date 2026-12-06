@@ -1,0 +1,10 @@
+com\esd\specialisation\AuthService.class
+com\esd\specialisation\ApiController.class
+com\esd\specialisation\Session.class
+com\esd\specialisation\App.class
+com\esd\specialisation\GlobalExceptionHandler.class
+com\esd\specialisation\ApiException.class
+com\esd\specialisation\WebConfig$1.class
+com\esd\specialisation\ApiController$GoogleLogin.class
+com\esd\specialisation\WebConfig.class
+com\esd\specialisation\CliRunner.class

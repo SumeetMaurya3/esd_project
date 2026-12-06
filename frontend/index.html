@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Specialisation</title>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 0; background: #f4f6f8; color: #222; }
+      .wrap { max-width: 900px; margin: 0 auto; padding: 24px; }
+      .card { background: #fff; border-radius: 10px; padding: 20px; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+      header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+      input, select, button { padding: 8px 10px; font-size: 14px; border: 1px solid #bbb; border-radius: 6px; }
+      button { background: #2d5be3; color: #fff; border: none; cursor: pointer; }
+      .filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
+      table { width: 100%; border-collapse: collapse; }
+      th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e3e3e3; }
+      .err { color: #c0392b; margin: 8px 0; }
+      .muted { color: #666; font-size: 14px; }
+      .center { max-width: 380px; margin: 80px auto; display: flex; flex-direction: column; gap: 14px; align-items: center; text-align: center; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
